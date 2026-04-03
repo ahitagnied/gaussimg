@@ -9,4 +9,14 @@ dependencies = [
     "numpy>=2.2.6",
     "pillow>=12.2.0",
     "tyro>=1.0.12",
+    "torch==2.11.0+cu128",
+    "packaging>=26.0",
 ]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
